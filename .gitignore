@@ -1,0 +1,12 @@
+# Generated data - regenerate with generator/generate_cmms_data.py
+data/raw/*.csv
+# Python
+__pycache__/
+.venv/
+#dbt / BigQuery
+dbt/target/
+dbt/logs/
+*.json.key
+credentials.json# OS / editor
+.DS_Store
+.vscode/
