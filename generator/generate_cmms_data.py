@@ -20,7 +20,7 @@ from pathlib import Path
 SEED = 42
 START = datetime(2023, 1, 1)
 END = datetime(2025, 12, 31)
-OUT = Path(__file__).parent / "data" / "raw"
+OUT = Path(__file__).resolve().parents[1] / "data" / "raw"
 
 ASSET_TYPES = ["press", "robot_cell", "conveyor", "cnc_machine",
                "paint_booth", "compressor", "forklift", "oven"]
